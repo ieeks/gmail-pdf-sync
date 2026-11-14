@@ -53,5 +53,16 @@
     "steuern": 5.95,
     "gesamt_inkl_ust": 55.24,
     "rechnungsnummer": "3102601838997"
+  },
+  {
+    "rechnungsdatum": "2026-11-10",
+    "zeitraum_von": "2026-10-01",
+    "zeitraum_bis": "2026-10-31",
+    "kwh": 283.65,
+    "energiekosten": 39.45,
+    "netzgebuehren": 28.62,
+    "steuern": 8.11,
+    "gesamt_inkl_ust": 80.41,
+    "rechnungsnummer": "3102601989405"
   }
 ]
