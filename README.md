@@ -84,3 +84,15 @@ Wallbox-Daten kommen aus `haushalte/haushalt.charges[]` im selben Projekt.
 
 PDFs und `.env` sind in `.gitignore` — sie landen nie im Repository.  
 Die `data/*.json` enthalten ausschließlich anonymisierte Zahlen (kein Name, keine Adresse, keine Kundennummer).
+
+## Automatischer Keepalive
+
+`Repository Keepalive` prüft täglich um 06:23 UTC den letzten Commit auf `main`.
+Nach 50 Tagen ohne Commit aktualisiert der Workflow ausschließlich
+`.github/repository-keepalive.md`, damit die geplanten Workflows vor GitHubs
+60-Tage-Inaktivitätsgrenze Repo-Aktivität erhalten.
+
+Änderungen an `.github/workflows/repository-keepalive.yml` erzeugen einen Probelauf
+mit einem Marker-Commit. Unter Actions → Repository Keepalive → Run workflow ist
+auch eine manuelle Prüfung mit derselben 50-Tage-Grenze möglich.
+Der vorhandene `GITHUB_TOKEN` genügt; zusätzliche Secrets sind nicht erforderlich.
